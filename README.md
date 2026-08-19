@@ -10,7 +10,7 @@ Para gerar as fotos aleatórias, esta aplicação consome a TheCatAPI:
 
 Como abrir e utilizar a aplicação
 1. Faça o download deste repositório ou clone para o seu computador.
-2. Certifique-se de que a API do Backend (Spring Boot) esteja rodando na sua máquina na porta `8080`.
+2. Certifique que a API do Backend (Spring Boot) esteja rodando na sua máquina na porta `8080`.
 3. Dê um duplo clique no arquivo `index.html` para abri-lo diretamente no seu navegador.
 4. Clique no botão "Buscar Gatinho Aleatório" e, se gostar da foto, clique em "Salvar no meu CatBook" para enviar os dados para a sua galeria.
 5. Role a página para baixo para ver sua galeria, onde você pode Editar ou Deletar os gatinhos salvos.
