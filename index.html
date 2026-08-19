@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatBook - A Rede dos Gatos</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Barra de Navegação -->
+    <nav class="navbar navbar-dark bg-primary shadow">
+        <div class="container">
+            <a class="navbar-brand" href="#">🐱 CatBook</a>
+        </div>
+    </nav>
+
+    <!-- Espaço onde vamos colocar os gatinhos -->
+    <div class="container mt-5">
+        <h2 class="text-center mb-4">Descubra Novos Gatinhos!</h2>
+        
+        <!-- Botão para chamar a API de gatos -->
+        <div class="text-center mb-4">
+            <button id="btn-buscar" class="btn btn-success btn-lg">Buscar Gatinho Aleatório</button>
+        </div>
+
+        <!-- Aqui é onde a foto do gato vai aparecer no futuro -->
+        <div id="area-gato" class="row justify-content-center">
+            <!-- O JavaScript vai injetar coisas aqui -->
+        </div>
+    </div>
+
+
+    <!-- Linha divisória para separar a tela -->
+    <hr class="my-5">
+
+    <!-- Seção do Banco de Dados (CRUD) -->
+    <div class="container pb-5">
+        <h2 class="text-center mb-4">🐾 Meus Gatinhos Salvos</h2>
+        
+        <!-- Onde a galeria vai ser montada pelo JavaScript -->
+        <div id="galeria-banco" class="row g-4">
+            <!-- Os cards dos gatos virão para cá -->
+        </div>
+    </div>
+
+    <!-- Linha divisória para separar a tela -->
+    <hr class="my-5">
+        
+        <!-- Onde a galeria vai ser montada pelo JavaScript -->
+        <div id="galeria-banco" class="row g-4">
+            <!-- Os cards dos gatos virão para cá -->
+        </div>
+    </div>
+
+    <!-- Nosso arquivo de lógica (vamos criar no próximo passo) -->
+    <script src="app.js"></script>
+</body>
+</html>
